@@ -1,0 +1,15 @@
+C:\Users\migue\source\repos\Arboles-AVL\Task en C# y Paralelizacion\Task en C# y Paralelizacion\bin\Debug\net10.0\Task en C# y Paralelizacion.exe
+C:\Users\migue\source\repos\Arboles-AVL\Task en C# y Paralelizacion\Task en C# y Paralelizacion\bin\Debug\net10.0\Task en C# y Paralelizacion.deps.json
+C:\Users\migue\source\repos\Arboles-AVL\Task en C# y Paralelizacion\Task en C# y Paralelizacion\bin\Debug\net10.0\Task en C# y Paralelizacion.runtimeconfig.json
+C:\Users\migue\source\repos\Arboles-AVL\Task en C# y Paralelizacion\Task en C# y Paralelizacion\bin\Debug\net10.0\Task en C# y Paralelizacion.dll
+C:\Users\migue\source\repos\Arboles-AVL\Task en C# y Paralelizacion\Task en C# y Paralelizacion\bin\Debug\net10.0\Task en C# y Paralelizacion.pdb
+C:\Users\migue\source\repos\Arboles-AVL\Task en C# y Paralelizacion\Task en C# y Paralelizacion\obj\Debug\net10.0\Task en C# y Paralelizacion.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\migue\source\repos\Arboles-AVL\Task en C# y Paralelizacion\Task en C# y Paralelizacion\obj\Debug\net10.0\Task en C# y Paralelizacion.AssemblyInfoInputs.cache
+C:\Users\migue\source\repos\Arboles-AVL\Task en C# y Paralelizacion\Task en C# y Paralelizacion\obj\Debug\net10.0\Task en C# y Paralelizacion.AssemblyInfo.cs
+C:\Users\migue\source\repos\Arboles-AVL\Task en C# y Paralelizacion\Task en C# y Paralelizacion\obj\Debug\net10.0\Task en C# y Paralelizacion.csproj.CoreCompileInputs.cache
+C:\Users\migue\source\repos\Arboles-AVL\Task en C# y Paralelizacion\Task en C# y Paralelizacion\obj\Debug\net10.0\Task en C# y Paralelizacion.sourcelink.json
+C:\Users\migue\source\repos\Arboles-AVL\Task en C# y Paralelizacion\Task en C# y Paralelizacion\obj\Debug\net10.0\Task en C# y Paralelizacion.dll
+C:\Users\migue\source\repos\Arboles-AVL\Task en C# y Paralelizacion\Task en C# y Paralelizacion\obj\Debug\net10.0\refint\Task en C# y Paralelizacion.dll
+C:\Users\migue\source\repos\Arboles-AVL\Task en C# y Paralelizacion\Task en C# y Paralelizacion\obj\Debug\net10.0\Task en C# y Paralelizacion.pdb
+C:\Users\migue\source\repos\Arboles-AVL\Task en C# y Paralelizacion\Task en C# y Paralelizacion\obj\Debug\net10.0\Task en C# y Paralelizacion.genruntimeconfig.cache
+C:\Users\migue\source\repos\Arboles-AVL\Task en C# y Paralelizacion\Task en C# y Paralelizacion\obj\Debug\net10.0\ref\Task en C# y Paralelizacion.dll

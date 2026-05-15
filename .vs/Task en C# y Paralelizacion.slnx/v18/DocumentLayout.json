@@ -1,0 +1,49 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\migue\\source\\repos\\Arboles-AVL\\Task en C# y Paralelizacion\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{33881769-026B-37BD-8BC4-91468BAC76EF}|Task en C# y Paralelizacion\\Task en C# y Paralelizacion.csproj|c:\\users\\migue\\source\\repos\\arboles-avl\\task en c# y paralelizacion\\task en c# y paralelizacion\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33881769-026B-37BD-8BC4-91468BAC76EF}|Task en C# y Paralelizacion\\Task en C# y Paralelizacion.csproj|solutionrelative:task en c# y paralelizacion\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\migue\\source\\repos\\Arboles-AVL\\Task en C# y Paralelizacion\\Task en C# y Paralelizacion\\Program.cs",
+              "RelativeDocumentMoniker": "Task en C# y Paralelizacion\\Program.cs",
+              "ToolTip": "C:\\Users\\migue\\source\\repos\\Arboles-AVL\\Task en C# y Paralelizacion\\Task en C# y Paralelizacion\\Program.cs",
+              "RelativeToolTip": "Task en C# y Paralelizacion\\Program.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAEAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T20:35:19.586Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
